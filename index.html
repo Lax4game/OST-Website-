@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.S.T Manager | Premium Steam Game Manager</title>
+    <meta name="description" content="Unlock, manage, and synchronize your AAA Steam games with ease using O.S.T Manager.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="glow-bg-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <img src="logo.jpg" alt="OST Manager Logo">
+                <span>O.S.T <strong>MANAGER</strong></span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" data-i18n="navFeatures">Features</a>
+                <a href="#premium" data-i18n="navVip">VIP Access</a>
+                <a href="#download" class="btn-primary-outline" data-i18n="navDownload">Download</a>
+                <button id="langToggle" class="btn-secondary" style="padding: 0.5rem 1rem; gap: 4px; cursor: pointer;">
+                    <i class="ri-global-line"></i> <span id="currentLang">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge" data-i18n="badge">🚀 O.S.T Engine v1.0.0 is Live</div>
+                <h1 class="glitch" id="mainTitle" data-text="Ultimate Control Over Your Steam Library" data-i18n="heroTitle">Ultimate Control Over Your Steam Library</h1>
+                <p data-i18n="heroDesc">O.S.T Manager automates game unlocking, manifest injection, and cloud sync for AAA titles directly on your Steam client. No manual patching required.</p>
+                <div class="cta-group">
+                    <a href="#download" class="btn-primary">
+                        <i class="ri-download-cloud-2-line"></i> <span data-i18n="btnDownload">Download App</span>
+                    </a>
+                    <a href="https://discord.gg/eavURCh65b" target="_blank" class="btn-secondary">
+                        <i class="ri-vip-crown-2-fill"></i> <span data-i18n="btnVip">Get VIP Key</span>
+                    </a>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-label" data-i18n="statGames">Supported Games</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label" data-i18n="statAuto">Automated</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-i18n="statSafe">Safe</span>
+                        <span class="stat-label">Cloud Sync</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="app-mockup glass-panel" style="padding: 0; background: transparent;">
+                    <img src="app-screenshot.jpg" alt="O.S.T Manager App Screenshot" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 24px;">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="featTitle">Next-Gen Game Management</h2>
+                <p data-i18n="featDesc">Everything you need to bypass limitations and enjoy top-tier games effortlessly.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card glass-panel fade-up">
+                    <div class="icon-box"><i class="ri-shopping-cart-fill"></i></div>
+                    <h3 data-i18n="feat1Title">Automated Store</h3>
+                    <p data-i18n="feat1Desc">Browse a rich catalog of over 50 AAA titles. Click 'Install' and let O.S.T handle the Lua injection and manifest downloading automatically.</p>
+                </div>
+                <div class="feature-card glass-panel fade-up" style="transition-delay: 0.1s;">
+                    <div class="icon-box"><i class="ri-cloud-windy-fill"></i></div>
+                    <h3 data-i18n="feat2Title">CloudRedirect Sync</h3>
+                    <p data-i18n="feat2Desc">Bypass Steam Cloud limits. Automatically back up and sync your progress to Google Drive or OneDrive.</p>
+                </div>
+                <div class="feature-card glass-panel fade-up" style="transition-delay: 0.2s;">
+                    <div class="icon-box"><i class="ri-coupon-3-fill"></i></div>
+                    <h3 data-i18n="feat3Title">Denuvo Ticket Extractor</h3>
+                    <p data-i18n="feat3Desc">Easily dump AppTickets and ETickets from your owned games with a single click to share with the community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <div class="download-box glass-panel">
+                <div class="download-info">
+                    <h2 data-i18n="dlTitle">Ready to elevate your gaming?</h2>
+                    <p data-i18n="dlDesc">Get O.S.T Manager today. Compatible with Windows 10 & 11.</p>
+                    <p class="version-info" data-i18n="dlVer" id="dlVerText">Current Version: <strong>v1.0.0</strong> | Size: ~85MB</p>
+                </div>
+                <div class="download-action">
+                    <a href="https://github.com/Lax4game/OST-Manager/releases/latest" id="downloadLatestBtn" class="btn-primary pulse" target="_blank">
+                        <i class="ri-windows-fill"></i> <span data-i18n="dlBtn">Download for Windows</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="logo.jpg" alt="OST Logo">
+                <span>O.S.T Manager</span>
+            </div>
+            <p data-i18n="footerCopy">&copy; 2026 O.S.T System by Aka-Roppyz. All rights reserved.</p>
+            <div class="social-links" style="margin-top: 1rem;">
+                <a href="https://discord.gg/eavURCh65b" target="_blank" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem; background: rgba(88, 101, 242, 0.1); border-color: rgba(88, 101, 242, 0.3);">
+                    <i class="ri-discord-fill" style="color: #5865F2; font-size: 1.2rem;"></i> <span data-i18n="discordBtn">Join our Discord Community</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
